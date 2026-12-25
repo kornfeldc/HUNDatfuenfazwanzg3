@@ -55,6 +55,8 @@ Photo albums for the gallery of the public homepage (svoe.og125.at/fotos). The p
 
 A user is inserted automatically on first Google login (`src/hooks.server.ts`). A disabled user keeps the row (and so the history entries stay attributable) but is sent to `/disabled` instead of `/l/**`; a restrictive policy `login_enabled` on every tenant table (and on insert/update/delete of `users`) denies the user all data access. Only `set_user_disabled` can change the flag (trigger `users_guard_disabled`).
 
+Through the API, `og` can only be set by an enabled admin: to the own `og`, for a user without one. Nobody can change `admin` or `login` through the API; admin rights are given in the SQL Editor (trigger `users_guard_access`).
+
 ### `history`
 `id` serial; `timestamp` timestamptz (default now); `userEmail` text; `action` text; `entityType` text; `entityId` text; `details` text; `og` integer
 

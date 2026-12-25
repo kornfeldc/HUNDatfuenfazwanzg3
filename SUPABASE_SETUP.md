@@ -146,3 +146,14 @@ registrations always get `photoConsent`. The function checks every field, create
 per hour and Ortsgruppe are accepted. New registrations are listed, newest first, in the tab **Personen → Anmeldungen** and show "Online angemeldet am …" in the person dialog.
 
 Run `pnpm test:registration` to check the function against PGlite.
+
+#### 11. Protecting Ortsgruppe and admin rights
+
+Run [`supabase/migrations/20261225120000_users_guard_access.sql`](supabase/migrations/20261225120000_users_guard_access.sql)
+in the Supabase SQL Editor. It can be rerun, needs no new app version and leaves the existing users as they are.
+
+From then on the API only accepts a change of `users.og` from an enabled admin, who assigns a user without an Ortsgruppe
+to the own one (**Mein Profil → Benutzer**). `users.admin` and `users.login` cannot be changed through the API at all: give
+admin rights in the SQL Editor, for example `update public.users set admin = true where login = '…';`.
+
+Run `pnpm test:users` to check this against PGlite.
