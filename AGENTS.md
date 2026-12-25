@@ -1,6 +1,6 @@
 # HUNDatfuenfazwanzg3 (HFZ)
 
-Management app for the dog training club SVÖ OG 125: persons and family members, course credits and attendance, cantina sales with prepaid credit, articles, and "ROB" courses with public registration. SvelteKit 2 / Svelte 5, Tailwind 4, shadcn-svelte, Supabase (Google login, Postgres with RLS). UI text is German; code and docs are English.
+Management app for the dog training club SVÖ OG 125: persons and family members, course credits and attendance, cantina sales with prepaid credit, and articles. SvelteKit 2 / Svelte 5, Tailwind 4, shadcn-svelte, Supabase (Google login, Postgres with RLS). UI text is German; code and docs are English.
 
 - `docs/data-model.md`: tables, columns and database functions. Read it before writing queries or migrations.
 - `SUPABASE_SETUP.md`: auth setup and every migration the user has to apply.

@@ -8,7 +8,6 @@ const modules = [
     { name: "Kurse", href: "/l/modules/course" },
     { name: "Personen", href: "/l/modules/persons" },
     { name: "Artikel", href: "/l/modules/articles" },
-    { name: "ROB", href: "/l/modules/rob" },
     { name: "Kalender", href: "/l/modules/calendar" },
     { name: "Statistiken", href: "/l/modules/statistics" },
 ];
@@ -17,7 +16,6 @@ const dialogs = [
     { name: "Verkauf", pattern: "/l/dialogs/sale" },
     { name: "Person", pattern: "/l/dialogs/person" },
     { name: "Artikel", pattern: "/l/dialogs/article" },
-    { name: "ROB", pattern: "/l/dialogs/rob" },
     { name: "Einstellungen", pattern: "/l/dialogs/user" },
 ];
 

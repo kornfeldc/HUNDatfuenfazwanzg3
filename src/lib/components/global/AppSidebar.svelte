@@ -4,7 +4,6 @@
     import {
         Euro,
         User,
-        CalendarClock,
         ShoppingBag,
         PawPrint,
         CalendarDays,
@@ -25,7 +24,6 @@
         // Personen and the online registrations, shown as tabs (PersonsTabs.svelte)
         { name: "Personen", href: "/l/modules/persons", icon: User, also: ["/l/modules/registrations"] },
         { name: "Artikel", href: "/l/modules/articles", icon: ShoppingBag },
-        { name: "ROB", href: "/l/modules/rob", icon: CalendarClock },
         { name: "Kalender", href: "/l/modules/calendar", icon: CalendarDays },
         { name: "Statistiken", href: "/l/modules/statistics", icon: BarChart2 },
         { name: "Historie", href: "/l/modules/history", icon: History },

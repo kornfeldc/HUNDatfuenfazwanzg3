@@ -157,3 +157,9 @@ to the own one (**Mein Profil → Benutzer**). `users.admin` and `users.login` c
 admin rights in the SQL Editor, for example `update public.users set admin = true where login = '…';`.
 
 Run `pnpm test:users` to check this against PGlite.
+
+#### 12. Removing the ROB courses
+
+Run [`supabase/migrations/20261225140000_drop_rob_courses.sql`](supabase/migrations/20261225140000_drop_rob_courses.sql)
+in the Supabase SQL Editor **after deploying the app** without the ROB module. It deletes `rob_course` and
+`rob_course_person` with all registrations and can be rerun.

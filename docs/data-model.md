@@ -32,14 +32,6 @@ Courses are only changed through the database functions below, which lock the pe
 
 Title and price are copied from the article, so later article edits do not change old sales.
 
-### `rob_course`
-`id` integer (serial); `og` integer; `date` date; `maxPersons` integer; `link` varchar (random public link id)
-
-### `rob_course_person`
-`id` integer (serial); `timestamp` timestamptz (default now); `robCourseId` integer; `personName` varchar; `dogName` varchar
-
-Filled by the public registration page `/rob/[link]`, which runs without login (role `anon`).
-
 ### `news`
 `id` integer (identity); `og` integer; `date` date; `title` text; `content` text; `isPublished` boolean (default true); `createdAt` timestamptz
 
