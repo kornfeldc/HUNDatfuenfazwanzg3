@@ -49,15 +49,6 @@ export interface IHfzApi {
     getStatisticsPersonSales(year?: string): Promise<Array<{label: string, value: number}>>;
     getAvailableYears(): Promise<Array<string>>;
 
-    getRobCourses(): Promise<Array<IRobCourse>>;
-    getRobCourse(id: IId): Promise<IRobCourse>;
-    getRobCourseByLink(link: string): Promise<IRobCourse>;
-    createRobCourse(robCourse: Partial<IRobCourse>): Promise<IRobCourse>;
-    updateRobCourse(robCourse: IRobCourse): Promise<IRobCourse>;
-    deleteRobCourse(id: IId): Promise<void>;
-    addRobCoursePerson(robCourseId: number, personName: string, dogName: string): Promise<void>;
-    deleteRobCoursePerson(id: number): Promise<void>;
-
     getNews(): Promise<Array<INews>>;
     getNewsEntry(id: IId): Promise<INews>;
     createNews(news: Partial<INews>): Promise<INews>;
@@ -210,20 +201,6 @@ export interface IPersonArticleUsage extends IId {
     article: IArticle;
     person: IPerson;
     amount: number;
-}
-
-export interface IRobCourse extends IId {
-    date: Date;
-    link: string;
-    maxPersons: number;
-    persons: Array<IRobCoursePerson>;
-}
-
-export interface IRobCoursePerson extends IId {
-    course: IRobCourse;
-    dogName: string;
-    personName: string;
-    timestamp: Date;
 }
 
 export interface INews extends IId {

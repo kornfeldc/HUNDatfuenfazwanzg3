@@ -9,8 +9,7 @@
 
     const hideSearchBar = $derived([
         '/l/dialogs/article',
-        '/l/dialogs/person',
-        '/l/dialogs/rob'
+        '/l/dialogs/person'
     ].some(path => $page.url.pathname.startsWith(path)));
 
     $effect(() => {

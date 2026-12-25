@@ -3,7 +3,7 @@
     import GlassBar from "./GlassBar.svelte";
     import GlassBarLink from "./GlassBarLink.svelte";
     import PlaceAtBottom from "./PlaceAtBottom.svelte";
-    import {Euro, User, CalendarClock, ShoppingBag, PawPrint} from "@lucide/svelte";
+    import {Euro, User, ShoppingBag, PawPrint} from "@lucide/svelte";
     
     import {uiState} from "$lib/stores/uiState.svelte";
 
@@ -12,7 +12,6 @@
         { name: "Kurse", href: "/l/modules/course" },
         { name: "Personen", href: "/l/modules/persons" },
         { name: "Artikel", href: "/l/modules/articles" },
-        { name: "ROB", href: "/l/modules/rob" },
     ]);
 
     const isSelected = (href: string) => {
@@ -33,8 +32,6 @@
         <User />
     {:else if href.toLowerCase().endsWith('articles') }
         <ShoppingBag />
-    {:else if href.toLowerCase().endsWith('rob') }
-        <CalendarClock />
     {/if}
 {/snippet}
 

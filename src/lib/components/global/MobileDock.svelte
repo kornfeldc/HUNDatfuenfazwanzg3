@@ -4,7 +4,6 @@
     import {
         Euro,
         User,
-        CalendarClock,
         ShoppingBag,
         PawPrint,
         PanelLeft,

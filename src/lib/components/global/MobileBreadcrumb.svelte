@@ -4,7 +4,6 @@
     import { breadcrumbStore } from '$lib/stores/breadcrumbStore.svelte';
     import {
         BarChart2,
-        CalendarClock,
         CalendarDays,
         Euro,
         Globe,
@@ -22,7 +21,6 @@
         persons:       { label: 'Personen',  href: '/l/modules/persons', icon: User },
         registrations: { label: 'Personen',  href: '/l/modules/registrations', icon: User },
         course:        { label: 'Kurse',     href: '/l/modules/course', icon: PawPrint },
-        rob:           { label: 'Rob',       href: '/l/modules/rob', icon: CalendarClock },
         news:          { label: 'Homepage',  href: '/l/modules/news', icon: Globe },
         albums:        { label: 'Homepage',  href: '/l/modules/albums', icon: Globe },
         mailingList:   { label: 'Homepage',  href: '/l/modules/mailingList', icon: Globe },

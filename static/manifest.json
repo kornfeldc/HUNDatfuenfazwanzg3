@@ -32,11 +32,6 @@
       "name": "Courses",
       "url": "/l/modules/course",
       "icons": [{ "src": "/logo.svg", "sizes": "any" }]
-    },
-    {
-      "name": "Rob",
-      "url": "/l/modules/rob",
-      "icons": [{ "src": "/logo.svg", "sizes": "any" }]
     }
   ]
 }
